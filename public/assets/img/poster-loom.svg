@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="#D9CFBB" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="#2A2A2A"/>
+  <rect width="960" height="540" fill="url(#dots)"/>
+  <circle cx="480" cy="240" r="145.8" fill="#D9CFBB" fill-opacity="0.22" stroke="#D9CFBB" stroke-width="4" stroke-dasharray="12 8"/>
+  <circle cx="480" cy="240" r="86.4" fill="#F0928F" fill-opacity="0.28" stroke="#F4EDE0" stroke-width="3"/>
+  <circle cx="480" cy="240" r="32.4" fill="#D9CFBB"/>
+  <rect x="28" y="28" width="904" height="484" fill="none" stroke="#F4EDE0" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="10 6"/>
+  <rect x="44" y="46" width="210" height="36" rx="4" fill="#D9CFBB"/>
+  <text x="58" y="70" font-family="sans-serif" font-weight="800" font-size="17" letter-spacing="2" fill="#2A2A2A">BRAND FILM • 16:9</text>
+  <text x="480" y="432" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="44" letter-spacing="2" fill="#F4EDE0">HANDS OF JAIPUR</text>
+  <text x="480" y="472" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="17" letter-spacing="2.5" fill="#D9CFBB">AURELIA LOOMS • 3.4X SEARCH</text>
+</svg>

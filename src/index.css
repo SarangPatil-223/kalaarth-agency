@@ -1,0 +1,226 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #D9CFBB;
+  --pink: #F0928F;
+  --charcoal: #2A2A2A;
+  --mauve: #B07A7A;
+  --brown: #6B4A45;
+  --cream: #F4EDE0;
+}
+
+@layer base {
+  html {
+    background-color: var(--paper);
+    color: var(--charcoal);
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: auto;
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--paper);
+    color: var(--charcoal);
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+    padding-bottom: calc(68px + env(safe-area-inset-bottom));
+  }
+
+  @media (min-width: 768px) {
+    body {
+      padding-bottom: 0;
+    }
+  }
+
+  /* Prevent iOS Safari zoom on input focus */
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}
+
+.font-devanagari {
+  font-family: 'Kalam', 'Yatra One', cursive;
+}
+
+.font-display {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.min-h-dvh-hero {
+  min-height: 100dvh;
+}
+
+@layer components {
+  /* Tactile Linocut / Ink-Stamp Cards & Buttons */
+  .ink-card {
+    border: 2px solid var(--charcoal);
+    box-shadow: 4px 4px 0 var(--charcoal);
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .ink-card:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 var(--charcoal);
+  }
+
+  @media (hover: hover) {
+    .ink-card-hover:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--charcoal);
+    }
+  }
+
+  .ink-btn {
+    min-height: 44px;
+    border: 2px solid var(--charcoal);
+    box-shadow: 3px 3px 0 var(--charcoal);
+    transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .ink-btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 var(--charcoal);
+  }
+
+  @media (hover: hover) {
+    .ink-btn:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 5px 5px 0 var(--charcoal);
+    }
+  }
+
+  /* Rough Ink Stamp Edge Filter */
+  .rough-frame {
+    filter: url(#linocut-rough);
+  }
+
+  /* Halftone Dot Overlay on Hover / Tap */
+  .halftone-surface {
+    position: relative;
+  }
+
+  .halftone-surface::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    background-image: radial-gradient(var(--charcoal) 1.1px, transparent 1.1px);
+    background-size: 7px 7px;
+    mix-blend-mode: multiply;
+    transition: opacity 0.25s ease;
+  }
+
+  @media (hover: hover) {
+    .halftone-surface:hover::after {
+      opacity: 0.14;
+    }
+  }
+
+  .halftone-surface:active::after {
+    opacity: 0.18;
+  }
+
+  /* Tap Ripple Effect */
+  .tap-ripple {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .tap-ripple::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(255, 255, 255, 0.45) 0%, transparent 65%);
+    transform: scale(0);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.35s ease, opacity 0.35s ease;
+  }
+
+  .tap-ripple:active::before {
+    transform: scale(1.8);
+    opacity: 1;
+    transition: 0s;
+  }
+}
+
+/* Film Sprocket Strip Pattern */
+.film-sprocket-bar {
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0px,
+    transparent 8px,
+    var(--paper) 8px,
+    var(--paper) 14px,
+    transparent 14px,
+    transparent 22px
+  );
+}
+
+/* Marquee Fallback / CSS Animation */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 26s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Pulse Ring for Sticky WhatsApp */
+@keyframes wa-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.65;
+  }
+  70% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.wa-pulse-ring {
+  animation: wa-pulse 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Hide scrollbars cleanly in horizontal touch strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .wa-pulse-ring {
+    animation: none !important;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
+}

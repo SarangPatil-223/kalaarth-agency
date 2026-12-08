@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="22" fill="#D9CFBB"/>
+  <circle cx="88" cy="40" r="24" fill="#6B4A45"/>
+  <path d="M20 74 L38 56 L66 56 L78 70 L108 70 L108 110 L20 110 Z" fill="#F0928F" stroke="#2A2A2A" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="72" cy="90" r="22" fill="#2A2A2A" stroke="#F0928F" stroke-width="4"/>
+  <circle cx="72" cy="90" r="11" fill="#F0928F"/>
+  <circle cx="72" cy="90" r="6" fill="#2A2A2A"/>
+  <text x="16" y="47" font-family="sans-serif" font-weight="700" font-size="22" fill="#B07A7A">~ कलार्थ</text>
+</svg>

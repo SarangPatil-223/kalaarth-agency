@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="#B07A7A" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="750" fill="#D9CFBB"/>
+  <rect width="600" height="750" fill="url(#dots)"/>
+  <circle cx="300" cy="345" r="162" fill="#B07A7A" fill-opacity="0.22" stroke="#B07A7A" stroke-width="4" stroke-dasharray="12 8"/>
+  <circle cx="300" cy="345" r="96" fill="#2A2A2A" fill-opacity="0.28" stroke="#2A2A2A" stroke-width="3"/>
+  <circle cx="300" cy="345" r="36" fill="#B07A7A"/>
+  <rect x="28" y="28" width="544" height="694" fill="none" stroke="#2A2A2A" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="10 6"/>
+  <rect x="44" y="46" width="210" height="36" rx="4" fill="#B07A7A"/>
+  <text x="58" y="70" font-family="sans-serif" font-weight="800" font-size="17" letter-spacing="2" fill="#2A2A2A">PRODUCT • 4:5</text>
+  <text x="300" y="642" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="44" letter-spacing="2" fill="#2A2A2A">TERRACOTTA SERUM</text>
+  <text x="300" y="682" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="17" letter-spacing="2.5" fill="#B07A7A">MITTI BOTANICS • +62% CONV.</text>
+</svg>

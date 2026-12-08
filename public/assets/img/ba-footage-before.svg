@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540">
+  <rect width="900" height="540" fill="#8D8B86"/>
+  <rect x="60" y="70" width="780" height="400" rx="12" fill="#A19F99" stroke="#706E69" stroke-width="3"/>
+  <circle cx="320" cy="255" r="115" fill="#B5B3AC"/>
+  <rect x="490" y="150" width="250" height="230" rx="18" fill="#95938D"/>
+  <path d="M90 420 Q280 310 470 390 T810 340 L810 470 L90 470 Z" fill="#7D7B75"/>
+  <text x="84" y="114" font-family="monospace" font-weight="700" font-size="22" fill="#52504C">S-LOG3 FLAT / UNGRADED • 6000K</text>
+  <text x="450" y="285" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="40" fill="#5E5C57" opacity="0.6">LOW CONTRAST RAW</text>
+</svg>

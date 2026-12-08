@@ -1,0 +1,42 @@
+[
+  {
+    "id": "t1",
+    "name": "Aarav Mehta",
+    "role": "Founder, Mitti Botanics",
+    "rating": 5,
+    "quote": "Our product page conversion jumped 62% within three weeks of swapping in Kalaarth's packshots and 9:16 demo reels. Zero fluff, insane taste.",
+    "result": "+62% PDP Conversion",
+    "hasVideo": true,
+    "videoPoster": "/assets/img/poster-skincare.svg",
+    "video": "/assets/video/reel-1.webm"
+  },
+  {
+    "id": "t2",
+    "name": "Rhea Deshmukh",
+    "role": "Marketing Lead, Veda Brews",
+    "rating": 5,
+    "quote": "We used to chase three different freelancers for shoot, edit, and design. Kalaarth runs the whole reel engine and sends cuts within 48 hours.",
+    "result": "1.8M Views in 14 Days",
+    "hasVideo": false
+  },
+  {
+    "id": "t3",
+    "name": "Kabir Malhotra",
+    "role": "Co-Founder, NourishDaily",
+    "rating": 5,
+    "quote": "Their 3-hook Meta ad variations dropped our CPA by 38%. They think like performance marketers, not just pretty-frame editors.",
+    "result": "4.6x Meta ROAS",
+    "hasVideo": true,
+    "videoPoster": "/assets/img/poster-ads.svg",
+    "video": "/assets/video/ads-1.webm"
+  },
+  {
+    "id": "t4",
+    "name": "Nandini Kulkarni",
+    "role": "Director, Sahyadri Retreats",
+    "rating": 5,
+    "quote": "The FPV drone walkthrough and WhatsApp landing funnel filled out our monsoon weekends without relying on aggregator commissions.",
+    "result": "310+ Direct Bookings",
+    "hasVideo": false
+  }
+]

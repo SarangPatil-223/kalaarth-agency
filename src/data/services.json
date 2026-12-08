@@ -1,0 +1,122 @@
+[
+  {
+    "id": "reels",
+    "number": "01",
+    "title": "Reels & Short-Form Content",
+    "tag": "Instagram • YouTube Shorts",
+    "pitch": "Scroll-stopping vertical storytelling built for the 1.5-second hook window. Scripting, shooting, pacing, and sound design that feeds the algorithm.",
+    "deliverables": ["Hook Scripting", "9:16 Shoot & Edit", "Dynamic Captions", "Trending Audio Sync"],
+    "icon": "Smartphone",
+    "accent": "#F0928F"
+  },
+  {
+    "id": "cinematography",
+    "number": "02",
+    "title": "Cinematography & Brand Films",
+    "tag": "Commercials • Corporate • Events",
+    "pitch": "Cinema-grade frames with tactile lighting, anamorphic depth, and emotion-first narrative arcs that elevate brand perception overnight.",
+    "deliverables": ["4K/6K Cinema Rig", "Lighting & Set Design", "Director Treatment", "Hero Brand Film"],
+    "icon": "Film",
+    "accent": "#B07A7A"
+  },
+  {
+    "id": "product",
+    "number": "03",
+    "title": "Product Photography & Videography",
+    "tag": "E-Commerce • Packshots • 360°",
+    "pitch": "Make skincare, F&B, fashion, and D2C hardware look irresistibly touchable. Crisp macro packshots, 360° spins, and editorial lifestyle sets.",
+    "deliverables": ["Studio Packshots", "360° Spin Reels", "Lifestyle Styling", "Amazon & D2C Ready"],
+    "icon": "Camera",
+    "accent": "#F0928F"
+  },
+  {
+    "id": "post",
+    "number": "04",
+    "title": "Video Editing & Post-Production",
+    "tag": "Color Grading • VFX • Sound",
+    "pitch": "Send us raw footage; get back theater-ready cuts. DaVinci Resolve film emulation, kinetic typography, SFX layering, and clean subtitles.",
+    "deliverables": ["Film Color Grading", "Motion Graphics", "SFX & Foley Mix", "Multi-Ratio Exports"],
+    "icon": "Scissors",
+    "accent": "#B07A7A"
+  },
+  {
+    "id": "social",
+    "number": "05",
+    "title": "Social Media Management & Calendars",
+    "tag": "Strategy • Scheduling • Growth",
+    "pitch": "No more last-minute posting panic. We own your monthly content calendar, captions, hashtag research, and audience retention loops.",
+    "deliverables": ["30-Day Calendar", "Trend Spotting", "Community Hooks", "Monthly Analytics"],
+    "icon": "CalendarDays",
+    "accent": "#F0928F"
+  },
+  {
+    "id": "design",
+    "number": "06",
+    "title": "Graphic Design & Branding",
+    "tag": "Logos • Packaging • Carousels",
+    "pitch": "Tactile, memorable brand systems—from ink-stamped visual identities and packaging dielines to high-CTR YouTube thumbnails and IG carousels.",
+    "deliverables": ["Brand Identity", "Packaging Design", "IG Carousels", "High-CTR Thumbnails"],
+    "icon": "Palette",
+    "accent": "#B07A7A"
+  },
+  {
+    "id": "ads",
+    "number": "07",
+    "title": "Performance Ads & Lead Generation",
+    "tag": "Meta Ads • Google • Funnels",
+    "pitch": "Creative is the #1 targeting lever. We build thumb-stopping ad variations, hook tests, and conversion landing pages engineered for ROAS.",
+    "deliverables": ["3-Hook Ad Variants", "Meta & Google Setup", "Conversion Funnels", "Weekly ROAS Tuning"],
+    "icon": "TrendingUp",
+    "accent": "#F0928F"
+  },
+  {
+    "id": "seo",
+    "number": "08",
+    "title": "SEO & Website / Landing Pages",
+    "tag": "High-Speed Web • Search Growth",
+    "pitch": "Mobile-first landing pages that load under a second and rank on Google, paired with WhatsApp-first lead capture that converts cold clicks.",
+    "deliverables": ["Landing Pages", "Technical SEO", "Speed Optimization", "WhatsApp Lead Flows"],
+    "icon": "Globe",
+    "accent": "#B07A7A"
+  },
+  {
+    "id": "drone",
+    "number": "09",
+    "title": "Drone & Aerial Shoots",
+    "tag": "FPV • Cinema Aerials • Real Estate",
+    "pitch": "Sweeping establishing shots and agile indoor FPV fly-throughs for hospitality, factories, resorts, and luxury real estate launches.",
+    "deliverables": ["DGCA Certified Pilots", "Indoor FPV Tours", "4K Aerial Reels", "Location Scouting"],
+    "icon": "Compass",
+    "accent": "#F0928F"
+  },
+  {
+    "id": "podcast",
+    "number": "10",
+    "title": "Podcast, Interview & Corporate Video",
+    "tag": "Multi-Cam • Studio • Founder Stories",
+    "pitch": "Turn one 45-minute founder conversation into 15 punchy micro-clips, a polished YouTube episode, and LinkedIn authority assets.",
+    "deliverables": ["3-Cam Lighting Setup", "Broadcast Audio", "15+ Micro Clips", "Founder Documentaries"],
+    "icon": "Mic",
+    "accent": "#B07A7A"
+  },
+  {
+    "id": "ugc",
+    "number": "11",
+    "title": "Influencer & UGC Content Production",
+    "tag": "Creator Casting • Native Ads",
+    "pitch": "Authentic, unscripted-feeling creator reviews and native testimonials scripted by performance marketers so they actually convert.",
+    "deliverables": ["Creator Casting", "Scripted Native Hooks", "Usage Rights Included", "A/B Creator Splits"],
+    "icon": "Users",
+    "accent": "#F0928F"
+  },
+  {
+    "id": "ai",
+    "number": "12",
+    "title": "AI-Assisted Creatives & Motion Graphics",
+    "tag": "Hybrid VFX • 3D • Spec Ads",
+    "pitch": "Impossible concepts on indie budgets—CGI product reveals, AI moodboards, kinetic 3D type, and surreal spec commercials.",
+    "deliverables": ["3D Product Reveals", "Motion Typography", "AI Concept Boards", "Surreal Ad Hooks"],
+    "icon": "Sparkles",
+    "accent": "#B07A7A"
+  }
+]

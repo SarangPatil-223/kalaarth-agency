@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="#B07A7A" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#2A2A2A"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+  <circle cx="400" cy="270" r="162" fill="#B07A7A" fill-opacity="0.22" stroke="#B07A7A" stroke-width="4" stroke-dasharray="12 8"/>
+  <circle cx="400" cy="270" r="96" fill="#F0928F" fill-opacity="0.28" stroke="#F4EDE0" stroke-width="3"/>
+  <circle cx="400" cy="270" r="36" fill="#B07A7A"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#F4EDE0" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="10 6"/>
+  <rect x="44" y="46" width="210" height="36" rx="4" fill="#B07A7A"/>
+  <text x="58" y="70" font-family="sans-serif" font-weight="800" font-size="17" letter-spacing="2" fill="#2A2A2A">3-CAM STUDIO</text>
+  <text x="400" y="492" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="44" letter-spacing="2" fill="#F4EDE0">FOUNDERS UNCUT</text>
+  <text x="400" y="532" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="17" letter-spacing="2.5" fill="#B07A7A">420+ INBOUND LEADS</text>
+</svg>

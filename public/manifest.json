@@ -1,0 +1,24 @@
+{
+  "name": "कलार्थ (Kalaarth) — Creative Media Agency",
+  "short_name": "Kalaarth",
+  "description": "Video Editor | Cinematographer | Designer — Media content creative agency in India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#D9CFBB",
+  "theme_color": "#D9CFBB",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/kalaarth-logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
